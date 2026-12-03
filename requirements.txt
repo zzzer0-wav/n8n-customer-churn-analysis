@@ -1,0 +1,6 @@
+# Local cleaning verified with Python 3.12.14 and the versions below.
+pandas==3.0.1
+numpy==2.3.5
+# Required by the preserved importer; not used in the offline verification.
+# This range is a reproduction dependency, not an original environment lock.
+psycopg2-binary>=2.9,<3
