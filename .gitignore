@@ -1,0 +1,23 @@
+# Private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# Local data: obtain using data/README.md
+data/*.csv
+
+# Python environment and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Unreviewed service exports and execution data
+n8n/private/
+reports/private/
+.DS_Store
+Thumbs.db
